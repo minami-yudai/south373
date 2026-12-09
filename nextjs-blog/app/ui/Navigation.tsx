@@ -14,7 +14,7 @@ export default function Navigation() {
     });
 
   return (
-    <header className="bg-blue-500 text-white p-4">
+    <header className="bg-[#867f1a] text-white p-4">
       <nav className="container mx-auto flex justify-between items-center">
         <Link href="/" className="flex items-center space-x-2">
           <Image src="/logo.png" alt="My Blog Logo" width={40} height={40} />
